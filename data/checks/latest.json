@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:05:09Z",
+ "generated": "2026-12-01T07:02:51Z",
  "latest": {
   "lexwork-nidau-city|switzerland/bern/nidau/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 58,
     "source_in_scope": 58
    },
-   "check_id": "ch-lexwork-nidau-city-20261130T060153Z",
+   "check_id": "ch-lexwork-nidau-city-20261201T061039Z",
    "commits": null,
    "corpus": "switzerland/bern/nidau/acts",
    "error": null,
-   "finished": "2026-11-30T06:02:19Z",
+   "finished": "2026-12-01T06:11:01Z",
    "flags": [
     {
-     "detail": "1 of 21 texts differ from the source",
+     "detail": "1 of 16 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -42,7 +42,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 24,
+   "requests": 18,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "94 entries, 94 in force (nidau.tlex.ch)",
    "source": "lexwork-nidau-city",
-   "started": "2026-11-30T06:01:53Z",
+   "started": "2026-12-01T06:10:39Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 10,
-    "versions_checked": 21,
+    "versions_checked": 16,
     "versions_differ": 1
    }
   }
