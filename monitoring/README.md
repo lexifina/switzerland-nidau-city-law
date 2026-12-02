@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Nidau: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-01 06:11 UTC, Nidau: Systematische Sammlung (nidau.tlex.ch): 18 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 32 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-02 05:54 UTC, Nidau: Systematische Sammlung (nidau.tlex.ch): 17 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 32 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Nidau: Systematische Sammlung (nidau.tlex.ch)](https://nidau.tlex.ch/) | `<act>/` | täglich | 2026-12-01 06:11 UTC | keine Änderung | beobachtet |
+| [Nidau: Systematische Sammlung (nidau.tlex.ch)](https://nidau.tlex.ch/) | `<act>/` | täglich | 2026-12-02 05:54 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 05:54](checks/2026-12.md#ch-lexwork-nidau-city-20261202t055411z) | lexwork-nidau-city | 17 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-01 06:10](checks/2026-12.md#ch-lexwork-nidau-city-20261201t061039z) | lexwork-nidau-city | 18 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-30 06:01](checks/2026-11.md#ch-lexwork-nidau-city-20261130t060153z) | lexwork-nidau-city | 24 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-29 05:51](checks/2026-11.md#ch-lexwork-nidau-city-20261129t055156z) | lexwork-nidau-city | 34 | 0 | 0 | 0 | 33 (0) | keine Änderung `verify-differ` | — |
