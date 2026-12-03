@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Nidau only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-02 05:54 UTC, Nidau: systematic collection (nidau.tlex.ch): 17 addresses read; 0 added, 0 changed, 0 removed; no change; 32 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-03 05:50 UTC, Nidau: systematic collection (nidau.tlex.ch): 18 addresses read; 0 added, 0 changed, 0 removed; no change; 32 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Nidau: systematic collection (nidau.tlex.ch)](https://nidau.tlex.ch/) | `<act>/` | daily | 2026-12-02 05:54 UTC | no change | watched |
+| [Nidau: systematic collection (nidau.tlex.ch)](https://nidau.tlex.ch/) | `<act>/` | daily | 2026-12-03 05:50 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-03 05:49](checks/2026-12.md#ch-lexwork-nidau-city-20261203t054949z) | lexwork-nidau-city | 18 | 0 | 0 | 0 | 32 (0) | no change `verify-differ` | — |
 | [2026-12-02 05:54](checks/2026-12.md#ch-lexwork-nidau-city-20261202t055411z) | lexwork-nidau-city | 17 | 0 | 0 | 0 | 32 (0) | no change `verify-differ` | — |
 | [2026-12-01 06:10](checks/2026-12.md#ch-lexwork-nidau-city-20261201t061039z) | lexwork-nidau-city | 18 | 0 | 0 | 0 | 32 (0) | no change `verify-differ` | — |
 | [2026-11-30 06:01](checks/2026-11.md#ch-lexwork-nidau-city-20261130t060153z) | lexwork-nidau-city | 24 | 0 | 0 | 0 | 32 (0) | no change `verify-differ` | — |
