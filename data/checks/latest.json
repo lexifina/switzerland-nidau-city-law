@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:23:53Z",
+ "generated": "2026-12-10T00:55:03Z",
  "latest": {
   "lexwork-nidau-city|switzerland/bern/nidau/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 58,
     "source_in_scope": 58
    },
-   "check_id": "ch-lexwork-nidau-city-20261209T154932Z",
+   "check_id": "ch-lexwork-nidau-city-20261210T001741Z",
    "commits": null,
    "corpus": "switzerland/bern/nidau/acts",
    "error": null,
-   "finished": "2026-12-09T15:49:54Z",
+   "finished": "2026-12-10T00:18:04Z",
    "flags": [
     {
-     "detail": "1 of 14 texts differ from the source",
+     "detail": "1 of 18 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "94 entries, 94 in force (nidau.tlex.ch)",
    "source": "lexwork-nidau-city",
-   "started": "2026-12-09T15:49:32Z",
+   "started": "2026-12-10T00:17:41Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 10,
-    "versions_checked": 14,
+    "versions_checked": 18,
     "versions_differ": 1
    }
   }
