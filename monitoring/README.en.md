@@ -6,18 +6,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Nidau only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:18 UTC, Nidau: systematic collection (nidau.tlex.ch): 18 addresses read; 0 added, 0 changed, 0 removed; no change; 32 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-11 15:06 UTC, Nidau: systematic collection (nidau.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Nidau: systematic collection (nidau.tlex.ch)](https://nidau.tlex.ch/) | `<act>/` | daily | 2026-12-10 00:18 UTC | no change | watched |
+| [Nidau: systematic collection (nidau.tlex.ch)](https://nidau.tlex.ch/) | `<act>/` | daily | 2026-12-10 00:18 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ch-lexwork-nidau-city-20261211t150629z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:06](checks/2026-12.md#ch-lexwork-nidau-city-20261211t140641z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:06](checks/2026-12.md#ch-lexwork-nidau-city-20261211t130647z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:07](checks/2026-12.md#ch-lexwork-nidau-city-20261211t120703z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:21](checks/2026-12.md#ch-lexwork-nidau-city-20261211t112131z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:06](checks/2026-12.md#ch-lexwork-nidau-city-20261211t100637z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:06](checks/2026-12.md#ch-lexwork-nidau-city-20261211t090637z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-nidau-city-20261211t052903z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:17](checks/2026-12.md#ch-lexwork-nidau-city-20261210t001741z) | lexwork-nidau-city | 18 | 0 | 0 | 0 | 32 (0) | no change `verify-differ` | — |
 | [2026-12-09 15:49](checks/2026-12.md#ch-lexwork-nidau-city-20261209t154932z) | lexwork-nidau-city | 18 | 0 | 0 | 0 | 32 (0) | no change `verify-differ` | — |
 | [2026-12-08 05:54](checks/2026-12.md#ch-lexwork-nidau-city-20261208t055443z) | lexwork-nidau-city | 17 | 0 | 0 | 0 | 32 (0) | no change `verify-differ` | — |
