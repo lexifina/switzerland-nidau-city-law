@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Nidau only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:07 UTC, Nidau: systematic collection (nidau.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:24 UTC, Nidau: systematic collection (nidau.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-nidau-city-20261226t212441z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-nidau-city-20261223t080921z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:19](checks/2026-12.md#ch-lexwork-nidau-city-20261223t051959z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-nidau-city-20261222t150701z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-nidau-city-20261222t140939z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-nidau-city-20261222t130918z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,10 +125,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:51](checks/2026-11.md#ch-lexwork-nidau-city-20261129t055156z) | lexwork-nidau-city | 34 | 0 | 0 | 0 | 33 (0) | no change `verify-differ` | — |
 | [2026-11-28 05:59](checks/2026-11.md#ch-lexwork-nidau-city-20261128t055919z) | lexwork-nidau-city | 26 | 0 | 0 | 0 | 32 (0) | no change `verify-differ` | — |
 | [2026-11-27 06:03](checks/2026-11.md#ch-lexwork-nidau-city-20261127t060341z) | lexwork-nidau-city | 23 | 0 | 0 | 0 | 32 (0) | no change `verify-differ` | — |
-| [2026-11-26 06:10](checks/2026-11.md#ch-lexwork-nidau-city-20261126t061012z) | lexwork-nidau-city | 26 | 0 | 0 | 0 | 32 (0) | no change `verify-differ` | — |
-| [2026-11-25 06:30](checks/2026-11.md#ch-lexwork-nidau-city-20261125t063051z) | lexwork-nidau-city | 40 | 19 | 0 | 0 | 32 (0) | changes found `verify-differ` | [34](https://github.com/lexifina/switzerland-nidau-city-law/compare/745d0d24dd07...8b56545ebb44) |
-| [2026-11-24 14:44](checks/2026-11.md#ch-lexwork-nidau-city-20261124t144412z) | lexwork-nidau-city | 28 | 19 | 0 | 0 | 51 (0) | the check failed | — |
-| [2026-11-24 12:11](checks/2026-11.md#ch-lexwork-nidau-city-20261124t121103z) | lexwork-nidau-city | 101 | 51 | 0 | 0 | 51 (0) | the check failed | — |
 
 ## Check it yourself
 
