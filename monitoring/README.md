@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Nidau: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-26 21:24 UTC, Nidau: Systematische Sammlung (nidau.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-29 15:06 UTC, Nidau: Systematische Sammlung (nidau.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,14 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-nidau-city-20261229t150641z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 14:06](checks/2026-12.md#ch-lexwork-nidau-city-20261229t140656z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 13:06](checks/2026-12.md#ch-lexwork-nidau-city-20261229t130655z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 12:07](checks/2026-12.md#ch-lexwork-nidau-city-20261229t120747z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 11:06](checks/2026-12.md#ch-lexwork-nidau-city-20261229t110656z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 10:06](checks/2026-12.md#ch-lexwork-nidau-city-20261229t100653z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-nidau-city-20261229t080825z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 05:20](checks/2026-12.md#ch-lexwork-nidau-city-20261229t052025z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-nidau-city-20261226t212441z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-nidau-city-20261223t080921z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 05:19](checks/2026-12.md#ch-lexwork-nidau-city-20261223t051959z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,9 +130,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-02 05:54](checks/2026-12.md#ch-lexwork-nidau-city-20261202t055411z) | lexwork-nidau-city | 17 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-01 06:10](checks/2026-12.md#ch-lexwork-nidau-city-20261201t061039z) | lexwork-nidau-city | 18 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-30 06:01](checks/2026-11.md#ch-lexwork-nidau-city-20261130t060153z) | lexwork-nidau-city | 24 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-29 05:51](checks/2026-11.md#ch-lexwork-nidau-city-20261129t055156z) | lexwork-nidau-city | 34 | 0 | 0 | 0 | 33 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-28 05:59](checks/2026-11.md#ch-lexwork-nidau-city-20261128t055919z) | lexwork-nidau-city | 26 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-27 06:03](checks/2026-11.md#ch-lexwork-nidau-city-20261127t060341z) | lexwork-nidau-city | 23 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
 
 ## Selbst prüfen
 
