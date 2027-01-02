@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-29T15:09:49Z",
+ "generated": "2027-01-02T15:10:37Z",
  "latest": {
   "lexwork-nidau-city|switzerland/bern/nidau/acts": {
    "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-nidau-city-20261229T150641Z",
+   "check_id": "ch-lexwork-nidau-city-20270102T150654Z",
    "commits": null,
    "corpus": "switzerland/bern/nidau/acts",
    "error": "RuntimeError: switzerland-nidau-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-29T15:06:42Z",
+   "finished": "2027-01-02T15:06:56Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-nidau-city",
-   "started": "2026-12-29T15:06:41Z",
+   "started": "2027-01-02T15:06:54Z",
    "unexplained": 0,
    "verify": null
   }

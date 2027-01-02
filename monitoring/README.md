@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Nidau: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-29 15:06 UTC, Nidau: Systematische Sammlung (nidau.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 15:06 UTC, Nidau: Systematische Sammlung (nidau.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,24 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:06](checks/2027-01.md#ch-lexwork-nidau-city-20270102t150654z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 14:06](checks/2027-01.md#ch-lexwork-nidau-city-20270102t140657z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-nidau-city-20270102t130638z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 12:08](checks/2027-01.md#ch-lexwork-nidau-city-20270102t120829z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-nidau-city-20270102t110620z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-nidau-city-20270102t100622z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-nidau-city-20270102t080739z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-nidau-city-20270102t050022z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-nidau-city-20270101t140811z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-nidau-city-20270101t130713z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-nidau-city-20270101t120706z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-nidau-city-20270101t110706z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-nidau-city-20270101t100706z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-nidau-city-20270101t090710z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-nidau-city-20270101t080708z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-nidau-city-20270101t051928z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 11:09](checks/2026-12.md#ch-lexwork-nidau-city-20261231t110912z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 05:16](checks/2026-12.md#ch-lexwork-nidau-city-20261231t051647z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-nidau-city-20261229t150641z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 14:06](checks/2026-12.md#ch-lexwork-nidau-city-20261229t140656z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 13:06](checks/2026-12.md#ch-lexwork-nidau-city-20261229t130655z) | lexwork-nidau-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -126,10 +144,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-06 05:58](checks/2026-12.md#ch-lexwork-nidau-city-20261206t055845z) | lexwork-nidau-city | 19 | 0 | 0 | 0 | 33 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-05 05:48](checks/2026-12.md#ch-lexwork-nidau-city-20261205t054839z) | lexwork-nidau-city | 18 | 0 | 0 | 0 | 33 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-04 05:51](checks/2026-12.md#ch-lexwork-nidau-city-20261204t055112z) | lexwork-nidau-city | 18 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
-| [2026-12-03 05:49](checks/2026-12.md#ch-lexwork-nidau-city-20261203t054949z) | lexwork-nidau-city | 18 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
-| [2026-12-02 05:54](checks/2026-12.md#ch-lexwork-nidau-city-20261202t055411z) | lexwork-nidau-city | 17 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
-| [2026-12-01 06:10](checks/2026-12.md#ch-lexwork-nidau-city-20261201t061039z) | lexwork-nidau-city | 18 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-30 06:01](checks/2026-11.md#ch-lexwork-nidau-city-20261130t060153z) | lexwork-nidau-city | 24 | 0 | 0 | 0 | 32 (0) | keine Änderung `verify-differ` | — |
 
 ## Selbst prüfen
 
